@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, height=device-height, initial-scale=1.0, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>Fruit Mill V5 · Orchard Rhythm</title>
+<link rel="stylesheet" href="style.css">
+</head><body>
+<main id="machine" aria-label="Fruit Mill game">
+<canvas id="board" width="840" height="1600" aria-label="Slice across fruit and let it fall into the mill"></canvas>
+<canvas id="fruit3d" width="504" height="960" aria-hidden="true" hidden></canvas>
+<canvas id="fruitfx" width="504" height="960" aria-hidden="true"></canvas>
+<header><div id="moves" class="badge"><span>MOVES</span><b id="count">1</b></div>
+<div id="name"><small>FRUIT MILL</small><strong id="level">Level 1</strong></div>
+<button class="icon" id="pause" aria-label="Pause"><svg viewBox="0 0 24 24"><path d="M8 5v14M16 5v14"/></svg></button></header>
+<div id="helper" hidden></div>
+<footer>
+<button class="icon" id="undo" aria-label="Undo last cut" disabled><svg viewBox="0 0 24 24"><path d="M9 3 3 9l6 6M4 9h10a6 6 0 0 1 0 12h-3"/></svg></button>
+<div id="meter"><div id="fill"></div><i id="meter-pulse" aria-hidden="true"></i><span id="percent">0%</span></div>
+<button class="icon" id="retry" aria-label="Restart level"><svg viewBox="0 0 24 24"><path d="M6 6a8.2 8.2 0 1 1-2.1 8.5M5 2v6h6"/></svg></button>
+</footer>
+<section id="shade" hidden><div id="party"></div>
+<article role="dialog" aria-labelledby="heading">
+<div id="prize"><div class="rays"></div>
+<svg viewBox="0 0 180 150" aria-hidden="true">
+<defs><linearGradient id="rind" x1="0" y1="0" x2="0.85" y2="0.95"><stop stop-color="#b9f027"/><stop offset="1" stop-color="#00a868"/></linearGradient><linearGradient id="soda" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ffce28"/><stop offset=".56" stop-color="#ff9545"/><stop offset="1" stop-color="#ff495f"/></linearGradient><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="white"/><stop offset=".7" stop-color="#c2fafd"/><stop offset="1" stop-color="#42dbfc"/></linearGradient></defs>
+<g stroke="#154579" stroke-linejoin="round" stroke-width="4">
+<g transform="rotate(-23 54 58)"><path d="M15 42A47 47 0 0 0 109 42Z" fill="url(#rind)"/><path fill="#ff4b54" stroke="#fff8b2" stroke-width="3" d="M23 43A39 39 0 0 0 101 43Z"/><g stroke="#591e43"><path d="M39 52l2 4m18 8 1 4M76 55l-1 4"/></g></g>
+<path d="M111 78l12-52 24-9" fill="none" stroke="#173c6e" stroke-width="13"/><path d="M111 78l12-52 24-9" fill="none" stroke="#ff666d" stroke-width="7"/>
+<path d="M45 59H139L127 131Q125 140 114 140H71Q60 140 59 131Z" fill="url(#g)"/>
+<path d="M53 71Q70 61 93 70T131 71L121 131H65Z" fill="url(#soda)" stroke="none"/>
+<rect x="42" y="52" width="100" height="13" rx="6" fill="url(#g)"/>
+<path d="M60 74l8 46m-14-62h36" stroke="#fff8"/>
+<path d="M95 77l7 14 16 3-12 11 3 16-14-8-15 8 3-16-12-11 17-3Z" fill="#fff47a" stroke="#b85b12" stroke-width="3"/>
+<path d="M147 67l4 9 10 4-10 3-4 10-4-10-10-3 10-4ZM58 3l4 10 10 3-10 4-4 10-4-10-10-4 10-3Z" fill="#ffed45" stroke="#fff" stroke-width="2.5"/>
+</g></svg></div>
+<small id="subhead">FRUIT MILL</small><h1 id="heading">Paused</h1>
+<p id="copy"></p><div id="options"></div></article></section>
+</main>
+<script src="vendor/planck.min.js"></script><script src="mesh.js"></script><script src="campaign100.js"></script><script src="physics.js"></script><script src="realistic.js"></script><script src="depth.js"></script><script src="cut-fx.js"></script><script src="opening-guide.js"></script><script src="difficulty.js"></script><script src="kinetic-feel.js"></script><script src="art.js"></script><script src="grind-fx.js"></script><script src="audio-feel.js"></script><script src="play.js"></script>
+</body></html>
